@@ -5,13 +5,13 @@
 class Runabout < Formula
   desc "Personal developer tools  -  mdq, linkari, ghwatch, runway, and more"
   homepage "https://github.com/thebrianlopez/runabout"
-  version "0.2.79"
+  version "0.2.80"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.79/runabout_0.2.79_darwin_amd64.tar.gz"
-      sha256 "dd0a86960101ba78f15a6faf984ce7d651577e98aee30f8d851b23a7b55ee901"
+      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.80/runabout_0.2.80_darwin_amd64.tar.gz"
+      sha256 "8f02160de0b4d88c69ef07209d23f72999eff4baf6f2d627df191ec57a87f127"
 
       define_method(:install) do
         bin.install "mdq"
@@ -29,8 +29,8 @@ class Runabout < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.79/runabout_0.2.79_darwin_arm64.tar.gz"
-      sha256 "6f28b14f54f16df6b81d72bbed60aec946c2d3d1adcfaead49a97ff0426bf341"
+      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.80/runabout_0.2.80_darwin_arm64.tar.gz"
+      sha256 "d40cc51e857de25557929c1b81f86d26428979309af53d13ed7d41fa859e4bdf"
 
       define_method(:install) do
         bin.install "mdq"
@@ -51,8 +51,8 @@ class Runabout < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.79/runabout_0.2.79_linux_amd64.tar.gz"
-      sha256 "7f6d5c90a90f240029e5fd0d51d70bd7594e1c9bb375e26f20a1a3cf36fb2af2"
+      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.80/runabout_0.2.80_linux_amd64.tar.gz"
+      sha256 "c881686c9bf462c2de7df98c06b2bc5d257c8d4cd45ab00736fc2f4aaeba61ed"
       define_method(:install) do
         bin.install "mdq"
         bin.install "perfgate"
@@ -69,8 +69,8 @@ class Runabout < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.79/runabout_0.2.79_linux_arm64.tar.gz"
-      sha256 "4ef1909a19a1ce225a8c8ea6e64a8867737d691131a786c28c4b23a5ae0cb8d2"
+      url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.80/runabout_0.2.80_linux_arm64.tar.gz"
+      sha256 "45980d94618d343455910dfb5c3ddb0c11b79378e23423779ad6af11b5b386c2"
       define_method(:install) do
         bin.install "mdq"
         bin.install "perfgate"
