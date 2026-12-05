@@ -5,21 +5,21 @@
 class TsGo < Formula
   desc "Tree-sitter-based structural Go source analysis CLI"
   homepage "https://github.com/thebrianlopez/runabout"
-  version "0.2.81"
+  version "0.2.82"
   license "MIT"
   depends_on :macos
 
   if Hardware::CPU.intel?
-    url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.81/ts-go_0.2.81_darwin_amd64.tar.gz"
-    sha256 "2511089cb4086837ab92a4463920fd57e4b49eca0d22836d1df89c8b53a44179"
+    url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.82/ts-go_0.2.82_darwin_amd64.tar.gz"
+    sha256 "c8a05ff1bd7bf9607f4c06ac5fea657ad9c05ef31a4895be8c7777bfd8718cc0"
 
     define_method(:install) do
       bin.install "ts-go"
     end
   end
   if Hardware::CPU.arm?
-    url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.81/ts-go_0.2.81_darwin_arm64.tar.gz"
-    sha256 "8f3e666e152cf387df12d511b07159e7facd807b87aba1b5179920c783a65dc9"
+    url "https://github.com/thebrianlopez/runabout/releases/download/v0.2.82/ts-go_0.2.82_darwin_arm64.tar.gz"
+    sha256 "c5a056cbc3897d063d7ebb0183f4fd40a6ac5029fcc16b74069cc664b2cf4af2"
 
     define_method(:install) do
       bin.install "ts-go"
